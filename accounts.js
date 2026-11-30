@@ -1,4 +1,4 @@
-// Local test prototype only. All requests use the isolated local test backend.
+// Creator account client. API is provided by the page configuration.
 let account=null, accountScreen='loading', activeDraft=null, activeProfile=null, profileBaseline=null, draftRevision=0, draftSeq=0, savedSeq=0, syncTimerAccount=null, syncInFlight=null, syncError='';
 const baseSave=save, baseRender=render, guestSubmit=submitProfile, guestFiles=addPortfolioFiles;
 const PASSWORD_HELP_URL='https://t.me/kinomoskva?text='+encodeURIComponent('Здравствуйте! Я забыл(а) пароль от аккаунта анкеты креатора. Помогите, пожалуйста, восстановить доступ.');
