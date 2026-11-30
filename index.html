@@ -328,4 +328,4 @@ function studioLogout(){sessionStorage.removeItem('km-studio-auth');studioAuth='
 async function bootShared(){if(page!=='db'){data=[];serverReady=true;render();return}if(!studioAuth){showStudioLogin();return}app.innerHTML='<p class="hint">Загружаем данные…</p>';try{let response=await studioFetch(API+'/profiles',{cache:'no-store'});if(response.status===401){studioLogout();return}if(!response.ok)throw new Error('load failed');data=await response.json();if(!Array.isArray(data))throw new Error('invalid data');for(const p of data)lastSynced.set(p.id,structuredClone(p));serverReady=true;selected=routeCreatorId();render()}catch(err){app.innerHTML='<div class="empty">Не удалось подключиться к базе. Проверьте соединение и обновите страницу.</div>'}}
 bootShared();
 
-</script><script src="/accounts.js"></script></body></html>
+</script><script src="/accounts.js?v=847e9907f3458900e0844e0e363cccc0113c5b6b"></script></body></html>
